@@ -1,20 +1,20 @@
 🤖 AI Agent Assistant
-🧩 Overview
+- 🧩 Overview
 
 This project is an AI Agent Assistant built using LangChain, LangGraph, and the OpenAI API.
 It acts as an intelligent chatbot capable of understanding user queries and executing specific tasks using custom tools — from performing calculations to telling jokes and fetching dictionary meanings.
 
 It combines the power of LLMs with real-world functionality through Python-defined tools.
 
-⚙️ Features
+- ⚙️ Features
 
-✅ Conversational Agent – Chat naturally with an AI assistant
-🧮 Calculator Tools – Perform addition, subtraction, multiplication, and division
-💬 Greeting Tool – Greets users in a friendly way
-😂 Joke Tool – Tells fun programming or general jokes
-📖 Dictionary Tool – Fetches real-time word meanings using an API
-💪 Motivation Tool – Gives short motivational quotes
-⚡ Streaming Responses – See answers appear word by word for an interactive chat feel
+- ✅ Conversational Agent – Chat naturally with an AI assistant
+- 🧮 Calculator Tools – Perform addition, subtraction, multiplication, and division
+- 💬 Greeting Tool – Greets users in a friendly way
+- 😂 Joke Tool – Tells fun programming or general jokes
+- 📖 Dictionary Tool – Fetches real-time word meanings using an API
+- 💪 Motivation Tool – Gives short motivational quotes
+- ⚡ Streaming Responses – See answers appear word by word for an interactive chat feel
 
 🧰 Tech Stack
 
